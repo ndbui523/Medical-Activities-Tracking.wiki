@@ -10,3 +10,4 @@
 * We will adhere to the best practices of our chosen framework, as well as the following:  
 * We will be using a client/server model, with an api doing the communicating between client and server  
 * We will also utilize tabs for indentation within documents, as opposed to spaces.  
+* At least two other members must review a merge request when a branch is being remerged in order to maintain code quality and consistency. Additionally, every time a branch is remerged all team members must pull in order to minimize conflicts.
