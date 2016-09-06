@@ -1,3 +1,5 @@
+###About the Project
+
 ####An application for medical students and advisors to track and visualize student progress towards necessary medical skills before graduation.  
 
 A problem that med students face is that they are unable to visualize their progress on the 15 core Entrustable Professional Activities (EPAs) which are  central to preparing medical students to enter the job market after med school. EPAs are tasks that can range from getting a patient's history to delivering bad news to a patient. The application we plan to build will be student facing and integrate lab and assessment data from Sakai to give students a real time tracker on their personalized EPA progress based on that data.  
