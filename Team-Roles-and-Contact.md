@@ -1,16 +1,15 @@
-Tommy Luo – Client Manager  
-tluo@live.unc.edu  
-919-348-2328  
+####Tommy Luo – Client Manager  
+Email: tluo@live.unc.edu  
+Phone: 919-348-2328  
 
-Grant Chapman – Project Manager  
-granthum@live.unc.edu  
-919-265-4481  
+####Grant Chapman – Project Manager  
+Email: granthum@live.unc.edu  
+Phone: 919-265-4481  
 
+####Matthew Cleveland – Editor  
+Email: mcclevel@live.unc.edu  
+Phone: 813-220-8706  
 
-Matthew Cleveland – Editor  
-mcclevel@live.unc.edu  
-813-220-8706  
-
-Nicholas Bui – Chief Architect  
-ndbui@live.unc.edu  
-919-607-3290  
+####Nicholas Bui – Chief Architect  
+Email: ndbui@live.unc.edu  
+Phone: 919-607-3290  
