@@ -1,1 +1,1 @@
-Welcome to the Medical-Activities-Tracking wiki!
+Description of project
