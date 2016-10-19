@@ -7,6 +7,6 @@ A problem that med students face is that they are unable to visualize their prog
 ###Links to sprint requirements:
 [User Manual](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/9.-User-Manuals)
 [Sprint 1 Test Plan](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/7.-Test-Plan#sprint-1)  
-[Sprint 1 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Docs#sprint-1)  
+[Sprint 1 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc#sprint-1)  
 [Sprint 2 Test Plan](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/7.-Test-Plan#sprint-2)  
-[Sprint 2 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Docs#sprint-2)
+[Sprint 2 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc#sprint-2)
