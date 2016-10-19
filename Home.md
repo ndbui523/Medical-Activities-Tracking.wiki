@@ -5,7 +5,7 @@
 A problem that med students face is that they are unable to visualize their progress on the 15 core Entrustable Professional Activities (EPAs) which are  central to preparing medical students to enter the job market after med school. EPAs are tasks that can range from getting a patient's history to delivering bad news to a patient. The application we plan to build will be student facing and integrate lab and assessment data from Sakai to give students a real time tracker on their personalized EPA progress based on that data.  
 
 ###Links to sprint requirements:
-[User Manual](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/9.-User-Manuals)
+[User Manual](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/9.-User-Manuals)  
 [Sprint 1 Test Plan](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/7.-Test-Plan#sprint-1)  
 [Sprint 1 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc)  
 [Sprint 2 Test Plan](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/7.-Test-Plan#sprint-2)  
