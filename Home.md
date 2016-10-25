@@ -11,7 +11,7 @@ A problem that med students face is that they are unable to visualize their prog
 
 
 
-####Sprint 2 Goals  
+###Sprint 2 Goals  
 Student User Case:
  * Set up the database and REST API 
  * Populate database with sample data 
