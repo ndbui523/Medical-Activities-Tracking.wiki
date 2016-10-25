@@ -9,7 +9,7 @@ A problem that med students face is that they are unable to visualize their prog
 [Sprint 1](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/Home#sprint-1-requirements)  
 [Sprint 2](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/Home#sprint-2-goals)  
 
-###Sprint 1 Requirements:  
+###Links to Sprint 1 Requirements:  
 [User Manual](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/9.-User-Manuals)  
 [Sprint 1 Test Plan](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/7.-Test-Plan#sprint-1)  
 [Sprint 1 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc)  
@@ -26,7 +26,7 @@ Student User Case:
  * Pull data into our application from database using our REST API
 
 
-###Links to sprint requirements:
+###Links to Sprint 2 Requirements:
 [User Manual](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/9.-User-Manuals)   
 [Sprint 2 Test Plan](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/7.-Test-Plan#sprint-2)  
 [Sprint 2 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc#sprint-2)
