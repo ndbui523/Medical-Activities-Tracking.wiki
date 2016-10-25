@@ -7,11 +7,11 @@ A problem that med students face is that they are unable to visualize their prog
 ###Links to Sprints
 [Requirements Sprint](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/6.-Requirements-Sprint-Deliverables)  
 [Sprint 1](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc)  
-[Sprint 2](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc#architecture)  
+[Sprint 2](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/Home-sprint-2-goals)  
 
 
 
-###Sprint 2 Goals  
+####Sprint 2 Goals  
 Student User Case:
  * Set up the database and REST API 
  * Populate database with sample data 
