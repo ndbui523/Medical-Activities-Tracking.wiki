@@ -25,7 +25,7 @@ Student User Case:
 ###Accomplished in Sprint 2
 Student User Case:
  * Set up the database and REST API 
- * Pull data into our application from database using our REST API
+ * Pull data into our application from JSON files using our REST API
 
 
 ###Links to Sprint 2 Requirements:
