@@ -1,6 +1,6 @@
 ###About the Project 
 
-[Link to application](http://medtrack.cs.unc.edu)
+[Link to application](http://medtrack.cs.unc.edu:3000)
 
 **An application for medical students and advisors to track and visualize student progress towards necessary medical skills before graduation.**  
 
