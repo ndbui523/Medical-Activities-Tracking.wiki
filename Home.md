@@ -36,3 +36,11 @@ Student User Case:
 [Sprint 2 Design Doc](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/8.-Design-Doc#sprint-2)
 
 [top](https://github.com/ndbui523/Medical-Activities-Tracking/wiki/Home)  
+
+###Sprint 3 Requirements:
+ * Integrate our application with the medical form group - expose a POST call
+ * Work with Chris on accessing one45 API
+
+###Accomplished in Sprint 3
+ * Exposed POST call to medical form collection group
+ * Proof of concept of one45 API, but out of date documentation
